@@ -14,7 +14,7 @@ description: |
 license: MIT
 grade: stable
 confinement: strict
-website: https://www.stirlingpdf.com
+website: https://www.stirling.com/
 source-code:
   - https://github.com/Stirling-Tools/Stirling-PDF
   - https://github.com/sidalit/stirling-pdf-snap
